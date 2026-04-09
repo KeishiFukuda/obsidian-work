@@ -1,0 +1,66 @@
+[DRY-RUN] 2026-04-06 22:50:45 Obsidian Vault Organizer 開始 (mode=--dry-run)
+[DRY-RUN] 2026-04-06 22:50:45 処理開始: 28ファイル
+[DRY-RUN] 2026-04-06 22:50:45 → ようこそ.md → 90.Archive/cleanup/ようこそ.md
+[DRY-RUN] 2026-04-06 22:50:45 → PDF=pictur/新規メモ.png → 60.Assets/新規メモ.png
+[DRY-RUN] 2026-04-06 22:50:45 → PDF=pictur/88A2874F-0110-4DCF-B775-DC9654566985.jpg → 60.Assets/88A2874F-0110-4DCF-B775-DC9654566985.jpg
+[DRY-RUN] 2026-04-06 22:50:45 → PDF=pictur/7C78459F-0D3A-4C65-83C8-F3EB52BE8204.jpg → 60.Assets/7C78459F-0D3A-4C65-83C8-F3EB52BE8204.jpg
+[DRY-RUN] 2026-04-06 22:50:45 → PDF=pictur/99514FF4-49DF-4429-A16B-C419EB8B55DB.jpg → 60.Assets/99514FF4-49DF-4429-A16B-C419EB8B55DB.jpg
+[DRY-RUN] 2026-04-06 22:50:45 → PDF=pictur/IMG_3005.png → 60.Assets/IMG_3005.png
+[DRY-RUN] 2026-04-06 22:50:45 → PDF=pictur/Image.pdf → 60.Assets/Image.pdf
+[DRY-RUN] 2026-04-06 22:50:45 → score/Complete Score - Für Elise, WoO 59 (Beethoven).pdf → 30.Music/楽譜/Complete Score - Für Elise, WoO 59 (Beethoven).pdf
+[DRY-RUN] 2026-04-06 22:50:45 → score/sussmayr_vn.pdf → 30.Music/楽譜/sussmayr_vn.pdf
+[DRY-RUN] 2026-04-06 22:50:45 → score/Stravinsky - Firebird Suite 1911 (Violins).pdf → 30.Music/楽譜/Stravinsky - Firebird Suite 1911 (Violins).pdf
+[DRY-RUN] 2026-04-06 22:50:45 → 音声/通話録音.m4a → 30.Music/音源/通話録音.m4a
+[DRY-RUN] 2026-04-06 22:50:45 → 音声/電話で録音中….m4a → 30.Music/音源/電話で録音中….m4a
+[DRY-RUN] 2026-04-06 22:50:45 → 音声/榎本圭さんとの通話.m4a → 30.Music/音源/榎本圭さんとの通話.m4a
+[DRY-RUN] 2026-04-06 22:50:45 → Apple Notes/Last login Thu Apr 21 102611 on ttys000.md → 90.Archive/tech-logs/Last login Thu Apr 21 102611 on ttys000.md
+[DRY-RUN] 2026-04-06 22:50:45 → Apple Notes/Last login Wed Apr 27 003431 on ttys002.md → 90.Archive/tech-logs/Last login Wed Apr 27 003431 on ttys002.md
+[DRY-RUN] 2026-04-06 22:50:45 → Apple Notes/Last login Wed Apr 20 011517 on ttys000.md → 90.Archive/tech-logs/Last login Wed Apr 20 011517 on ttys000.md
+[DRY-RUN] 2026-04-06 22:50:45 → Apple Notes/,.md → 90.Archive/cleanup/,.md
+[DRY-RUN] 2026-04-06 22:50:45 → Apple Notes/Last login Thu Apr 21 102656 on ttys000.md → 90.Archive/tech-logs/Last login Thu Apr 21 102656 on ttys000.md
+[DRY-RUN] 2026-04-06 22:50:45 → Apple Notes/Last login Thu Apr 21 001655 on ttys000.md → 90.Archive/tech-logs/Last login Thu Apr 21 001655 on ttys000.md
+[DRY-RUN] 2026-04-06 22:50:45 → Apple Notes/Complete Score - Für Elise, WoO 59 (Beethoven).md → 30.Music/楽譜/Complete Score - Für Elise, WoO 59 (Beethoven).md
+[DRY-RUN] 2026-04-06 22:50:45 → Apple Notes/通話録音.md → 30.Music/音源/通話録音.md
+[DRY-RUN] 2026-04-06 22:50:45 → Apple Notes/榎本圭さんとの通話.md → 30.Music/音源/榎本圭さんとの通話.md
+[DRY-RUN] 2026-04-06 22:50:45 → Apple Notes/河島楽器さんとの通話.md → 30.Music/音源/河島楽器さんとの通話.md
+[DRY-RUN] 2026-04-06 22:50:45 → Apple Notes/T&K Co., Ltd..md → 60.Assets/T&K Co., Ltd..md
+[DRY-RUN] 2026-04-06 22:50:45 → Apple Notes/8253.md → 60.Assets/8253.md
+[DRY-RUN] 2026-04-06 22:50:45 → Apple Notes/Image.pdf.md → 60.Assets/Image.pdf.md
+[DRY-RUN] 2026-04-06 22:50:45 → Apple Notes/2QzX56jcHzBwjLZ.md → 60.Assets/2QzX56jcHzBwjLZ.md
+[DRY-RUN] 2026-04-06 22:50:45 → Apple Notes/アナリーゼのやり方（上巻）.md → 30.Music/楽譜/アナリーゼのやり方（上巻）.md
+[DRY-RUN] 2026-04-06 22:50:45 完了: 成功 0, エラー 0
+[DRY-RUN] 2026-04-06 22:50:45 処理完了: 成功 0, エラー 0
+
+============================================================
+[EXEC] 2026-04-06 22:50:49 Obsidian Vault Organizer 開始 (mode=--execute)
+[EXEC] 2026-04-06 22:50:49 処理開始: 28ファイル
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: ようこそ.md → 90.Archive/cleanup/ようこそ.md
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: PDF=pictur/新規メモ.png → 60.Assets/新規メモ.png
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: PDF=pictur/88A2874F-0110-4DCF-B775-DC9654566985.jpg → 60.Assets/88A2874F-0110-4DCF-B775-DC9654566985.jpg
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: PDF=pictur/7C78459F-0D3A-4C65-83C8-F3EB52BE8204.jpg → 60.Assets/7C78459F-0D3A-4C65-83C8-F3EB52BE8204.jpg
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: PDF=pictur/99514FF4-49DF-4429-A16B-C419EB8B55DB.jpg → 60.Assets/99514FF4-49DF-4429-A16B-C419EB8B55DB.jpg
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: PDF=pictur/IMG_3005.png → 60.Assets/IMG_3005.png
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: PDF=pictur/Image.pdf → 60.Assets/Image.pdf
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: score/Complete Score - Für Elise, WoO 59 (Beethoven).pdf → 30.Music/楽譜/Complete Score - Für Elise, WoO 59 (Beethoven).pdf
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: score/sussmayr_vn.pdf → 30.Music/楽譜/sussmayr_vn.pdf
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: score/Stravinsky - Firebird Suite 1911 (Violins).pdf → 30.Music/楽譜/Stravinsky - Firebird Suite 1911 (Violins).pdf
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: 音声/通話録音.m4a → 30.Music/音源/通話録音.m4a
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: 音声/電話で録音中….m4a → 30.Music/音源/電話で録音中….m4a
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: 音声/榎本圭さんとの通話.m4a → 30.Music/音源/榎本圭さんとの通話.m4a
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: Apple Notes/Last login Thu Apr 21 102611 on ttys000.md → 90.Archive/tech-logs/Last login Thu Apr 21 102611 on ttys000.md
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: Apple Notes/Last login Wed Apr 27 003431 on ttys002.md → 90.Archive/tech-logs/Last login Wed Apr 27 003431 on ttys002.md
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: Apple Notes/Last login Wed Apr 20 011517 on ttys000.md → 90.Archive/tech-logs/Last login Wed Apr 20 011517 on ttys000.md
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: Apple Notes/,.md → 90.Archive/cleanup/,.md
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: Apple Notes/Last login Thu Apr 21 102656 on ttys000.md → 90.Archive/tech-logs/Last login Thu Apr 21 102656 on ttys000.md
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: Apple Notes/Last login Thu Apr 21 001655 on ttys000.md → 90.Archive/tech-logs/Last login Thu Apr 21 001655 on ttys000.md
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: Apple Notes/Complete Score - Für Elise, WoO 59 (Beethoven).md → 30.Music/楽譜/Complete Score - Für Elise, WoO 59 (Beethoven).md
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: Apple Notes/通話録音.md → 30.Music/音源/通話録音.md
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: Apple Notes/榎本圭さんとの通話.md → 30.Music/音源/榎本圭さんとの通話.md
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: Apple Notes/河島楽器さんとの通話.md → 30.Music/音源/河島楽器さんとの通話.md
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: Apple Notes/T&K Co., Ltd..md → 60.Assets/T&K Co., Ltd..md
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: Apple Notes/8253.md → 60.Assets/8253.md
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: Apple Notes/Image.pdf.md → 60.Assets/Image.pdf.md
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: Apple Notes/2QzX56jcHzBwjLZ.md → 60.Assets/2QzX56jcHzBwjLZ.md
+[EXEC] 2026-04-06 22:50:49 ✓ 移動完了: Apple Notes/アナリーゼのやり方（上巻）.md → 30.Music/楽譜/アナリーゼのやり方（上巻）.md
+[EXEC] 2026-04-06 22:50:49 完了: 成功 28, エラー 0
+[EXEC] 2026-04-06 22:50:49 処理完了: 成功 28, エラー 0

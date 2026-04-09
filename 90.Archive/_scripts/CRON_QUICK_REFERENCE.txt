@@ -1,0 +1,143 @@
+═══════════════════════════════════════════════════════════════
+Obsidian Vault - Cron スケジューリング クイックリファレンス
+═══════════════════════════════════════════════════════════════
+
+【基本コマンド】
+─────────────────────────────────────────────────────────
+
+crontab -e          ← crontab を編集
+crontab -l          ← 現在のcrontab を表示
+crontab -r          ← crontab を削除
+
+【すぐに使えるテンプレート】
+─────────────────────────────────────────────────────────
+
+■ 毎日午前9時にダッシュボード更新
+0 9 * * * /usr/bin/python3 /Users/fukudakeishi/Documents/Obsidian_Strage/90.Archive/_scripts/update_dashboard.py >> /Users/fukudakeishi/Documents/Obsidian_Strage/90.Archive/_scripts/dashboard_update.log 2>&1
+
+■ 毎週月曜午前8時に Apple Notes 仕分け
+0 8 * * 1 /usr/bin/python3 /Users/fukudakeishi/Documents/Obsidian_Strage/90.Archive/_scripts/sort_apple_notes.py >> /Users/fukudakeishi/Documents/Obsidian_Strage/90.Archive/_scripts/sort_apple_notes_log.txt 2>&1
+
+■ 毎月1日午前5時にフロントマター追加
+0 5 1 * * /usr/bin/python3 /Users/fukudakeishi/Documents/Obsidian_Strage/90.Archive/_scripts/add_frontmatter.py --execute
+
+【Cron 時間の指定方法】
+─────────────────────────────────────────────────────────
+
+分   時  日  月  曜日
+│    │   │   │   │
+│    │   │   │   └─ 0=日, 1=月, 2=火, 3=水, 4=木, 5=金, 6=土
+│    │   │   └───── 1-12
+│    │   └───────── 1-31
+│    └───────────── 0-23
+└──────────────────  0-59
+
+【よく使うパターン】
+─────────────────────────────────────────────────────────
+
+毎日午前9時:         0 9 * * *
+毎日午後3時:         0 15 * * *
+毎週月曜:            0 9 * * 1
+毎月1日:             0 9 1 * *
+毎6時間:             0 */6 * * *
+毎30分:              */30 * * * *
+毎時間:              0 * * * *
+朝8時～夜8時 毎時:    0 8-20 * * *
+平日のみ午前9時:      0 9 * * 1-5
+
+【動作確認】
+─────────────────────────────────────────────────────────
+
+# スクリプトを手動実行してテスト
+python3 /Users/fukudakeishi/Documents/Obsidian_Strage/90.Archive/_scripts/update_dashboard.py
+
+# ログを確認
+tail -f /Users/fukudakeishi/Documents/Obsidian_Strage/90.Archive/_scripts/dashboard_update.log
+
+# crontab に登録されているか確認
+crontab -l
+
+# システムログで実行履歴を確認（macOS）
+log stream --predicate 'eventMessage contains[cd] "cron"' --level debug
+
+【トラブルシューティング】
+─────────────────────────────────────────────────────────
+
+Q: Cron が実行されない
+A:
+  1. crontab -l で登録確認
+  2. ログファイルの権限確認: chmod 666 dashboard_update.log
+  3. Python パス確認: which python3
+  4. スクリプト直接実行でエラー確認: python3 update_dashboard.py
+
+Q: ログが出力されない
+A: ログディレクトリ権限確認
+  chmod 755 90.Archive/_scripts/
+  touch dashboard_update.log
+  chmod 666 dashboard_update.log
+
+Q: 時間が実行されない
+A: crontab.guru で構文確認（URL: https://crontab.guru）
+
+【永続的な設定方法】
+─────────────────────────────────────────────────────────
+
+1. テキストエディタで設定を作成
+   cat > /tmp/mycron.txt << 'EOF'
+   0 9 * * * /usr/bin/python3 ...
+   EOF
+
+2. crontab に登録
+   crontab /tmp/mycron.txt
+
+3. 確認
+   crontab -l
+
+【環境変数の設定】
+─────────────────────────────────────────────────────────
+
+crontab には環境変数が限定的です。
+必要に応じて絶対パスを指定してください:
+
+❌ python3 script.py
+✅ /usr/bin/python3 /path/to/script.py
+
+【複数スクリプトを連続実行】
+─────────────────────────────────────────────────────────
+
+0 9 * * * /usr/bin/python3 script1.py && /usr/bin/python3 script2.py && /usr/bin/python3 script3.py
+
+【ログファイル出力】
+─────────────────────────────────────────────────────────
+
+stdout と stderr をファイルに出力:
+>> logfile.txt 2>&1
+
+stdout のみ:
+>> logfile.txt
+
+stderr のみ:
+2>> logfile.txt
+
+タイムスタンプ付きで追記:
+| (echo "$(date)"; cat) >> logfile.txt 2>&1
+
+【参考リンク】
+─────────────────────────────────────────────────────────
+- Cron 構文チェック: https://crontab.guru
+- Cron 仕様: https://pubs.opengroup.org/onlinepubs/9699919799/utilities/crontab.html
+
+【実装済み】
+─────────────────────────────────────────────────────────
+✅ update_dashboard.py    - Home.md 統計更新
+✅ sort_apple_notes.py    - コンテンツ仕分け
+✅ add_frontmatter.py     - フロントマター追加
+✅ SCHEDULING_GUIDE.md    - 詳細ガイド
+
+現在のcrontab設定:
+$ crontab -l
+
+═══════════════════════════════════════════════════════════════
+Last Updated: 2026-04-06
+Status: ✅ Ready for Production
+═══════════════════════════════════════════════════════════════

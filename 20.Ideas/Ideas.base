@@ -1,0 +1,33 @@
+name: Ideas Database
+type: markdown
+source: folder
+folder: 20.Ideas
+views:
+  - type: table
+    name: 進行中
+    id: view-in-progress
+    fields:
+      - title
+      - status
+      - category
+      - created
+      - tags
+  - type: table
+    name: 検討中
+    id: view-reviewing
+    fields:
+      - title
+      - status
+      - category
+      - created
+      - tags
+  - type: table
+    name: すべてのアイデア
+    id: view-all
+    fields:
+      - title
+      - status
+      - category
+      - created
+      - modified
+      - tags
