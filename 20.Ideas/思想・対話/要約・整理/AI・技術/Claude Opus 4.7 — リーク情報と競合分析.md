@@ -5,12 +5,13 @@ modified: 2026-04-09
 status: 未検討
 category: 思想
 tags:
-  - メモ
   - AI
   - Anthropic
   - Claude
+  - tech
 source: https://www.youtube.com/watch?v=RNkQS0SLvj4
-related: []
+related:
+  - "[[90.Archive/Dev report/MCP-Security-Design-Notes]]"
 ---
 
 # Claude Opus 4.7 — リーク情報と競合分析

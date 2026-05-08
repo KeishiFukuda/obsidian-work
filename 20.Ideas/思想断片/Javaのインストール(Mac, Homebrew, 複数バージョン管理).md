@@ -4,9 +4,14 @@ created: 2022-04-21
 modified: 2022-04-21
 status: 未検討
 category: "思想"
-tags: []
+tags:
+  - tech
+  - Java
+  - Homebrew
 source: "Apple Notes"
-related: []
+related:
+  - "[[20.Ideas/思想断片/brew doctorエラー2022-04-29]]"
+  - "[[90.Archive/Dev report/2026-04-11]]"
 ---
 https://qiita.com/aoyaman/items/fdbc1b35ce841f730afc
 ※ brew cask install javaではなくbrew install java　で実行

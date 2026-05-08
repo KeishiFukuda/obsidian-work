@@ -13,7 +13,7 @@ from pathlib import Path
 from datetime import datetime
 from collections import defaultdict
 
-VAULT_ROOT = Path("/Users/fukudakeishi/Documents/Obsidian_Strage")
+VAULT_ROOT = Path("/Users/fukudakeishi/Documents/Obsidian_Work")
 HOME_MD = VAULT_ROOT / "00.Home/Home.md"
 IDEAS_FOLDER = VAULT_ROOT / "20.Ideas"
 MUSIC_FOLDER = VAULT_ROOT / "30.Music"

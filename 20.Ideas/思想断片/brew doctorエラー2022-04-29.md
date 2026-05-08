@@ -4,9 +4,14 @@ created: 2022-04-29
 modified: 2022-04-29
 status: 未検討
 category: "思想"
-tags: []
+tags:
+  - tech
+  - Homebrew
+  - zsh
 source: "Apple Notes"
-related: []
+related:
+  - "[[20.Ideas/思想断片/Javaのインストール(Mac, Homebrew, 複数バージョン管理)]]"
+  - "[[90.Archive/Dev report/2026-04-11]]"
 ---
 Please note that these warnings are just used to help the Homebrew maintainers
 with debugging if you file an issue. If everything you use Homebrew for is

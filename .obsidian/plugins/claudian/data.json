@@ -3,9 +3,17 @@
     "openTabs": [
       {
         "tabId": "tab-1775707602686-9h2ebqd",
-        "conversationId": "conv-1775900699464-4312nnbxs"
+        "conversationId": "conv-1777650761705-kzdw2cpad"
+      },
+      {
+        "tabId": "tab-1777698479443-nriwgr8",
+        "conversationId": "conv-1777700928304-hxewcpm3a"
+      },
+      {
+        "tabId": "tab-1777698528136-ow09nnu",
+        "conversationId": "conv-1777698596976-jbsinxrpi"
       }
     ],
-    "activeTabId": "tab-1775707602686-9h2ebqd"
+    "activeTabId": "tab-1777698479443-nriwgr8"
   }
 }
